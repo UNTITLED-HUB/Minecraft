@@ -1,6 +1,13 @@
 # Minecraft Mini
 
+**[웹에서 바로 플레이](https://untitled-hub.github.io/Minecraft/)** · 최신 Chrome, Edge, Safari, Firefox (PC·모바일)
+
 **[Android APK 다운로드 (1.6.1)](https://raw.githubusercontent.com/UNTITLED-HUB/Minecraft/main/MinecraftMini-1.6.1.apk)** · 약 84 MB · 패키지 `com.minecraft.mini`
+
+## 웹 버전
+- 설치 없이 위 링크를 열면 됩니다. 처음 열 때 약 84 MB를 받습니다(효과음과 음악은 필요할 때 받습니다).
+- 월드와 설정은 그 브라우저에 저장됩니다. 브라우저 데이터를 지우면 함께 사라지니, 오래 플레이할 월드는 앱 버전을 권장합니다.
+- 원작 소리 다운로드는 앱 버전에만 있습니다. 웹 버전은 설정 › 음악 및 소리 설정 › 원작 소리·음악 불러오기로 직접 가져올 수 있습니다.
 
 ## 설치
 1. 위 링크로 APK를 받아 여세요.
@@ -16,4 +23,4 @@
 ## 업데이트 정보
 `latest.json`에 최신 버전, APK 주소, 크기, SHA-256이 있습니다. 앱의 업데이트 확인이 이 파일을 읽습니다.
 
-이 저장소에는 설치 파일만 있고 소스 코드는 공개하지 않습니다. Minecraft Mini는 비공식 팬 프로젝트이며 Mojang Studios 및 Microsoft와 관련이 없습니다.
+이 저장소에는 설치 파일과 웹 버전 빌드(gh-pages 브랜치, 압축·난독화된 파일)만 있고 소스 코드는 공개하지 않습니다. Minecraft Mini는 비공식 팬 프로젝트이며 Mojang Studios 및 Microsoft와 관련이 없습니다.
