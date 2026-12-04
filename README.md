@@ -1,7 +1,19 @@
 # Minecraft Mini
 
-[Android APK 다운로드](https://github.com/UNTITLED-HUB/Minecraft/raw/refs/heads/main/MinecraftMini-1.1.apk)
+**[Android APK 다운로드 (1.6.1)](https://raw.githubusercontent.com/UNTITLED-HUB/Minecraft/main/MinecraftMini-1.6.1.apk)** · 약 84 MB · 패키지 `com.minecraft.mini`
 
-패키지 ID는 `com.minecraft.mini`입니다. 설치 후 처음 한 번 제공받은 `MinecraftMini-Data-1.1.zip`을 그대로 선택하세요. 게임 데이터를 별도로 보관해 APK는 약 17KB입니다.
+## 설치
+1. 위 링크로 APK를 받아 여세요.
+2. 처음 설치할 때는 브라우저나 파일 앱의 "출처를 알 수 없는 앱 설치"를 허용해야 합니다.
+3. 1.6.1부터는 앱을 켤 때 새 버전을 확인하고, 업데이트를 물어본 뒤 설치합니다. 1.6 이하를 쓰고 있다면 이 APK를 한 번 직접 설치하세요. 데이터는 그대로 유지됩니다.
 
-타이틀의 **함께 짓기 (2인)**에서 방을 만들고 22자리 초대 코드를 친구에게 보내세요. 친구가 코드를 입력하고 **참여**하면 새 평지에서 함께 지을 수 있습니다. 두 플레이어 모두 인터넷 연결이 필요합니다. EMQX 공개 중계 서비스를 사용합니다.
+## 원작 소리
+설정 › 음악 및 소리 설정 › 원작 소리 다운로드...에서 Minecraft 26.3의 원작 효과음(약 80 MB, 음악 포함 시 약 360 MB)을 Mojang 공식 서버에서 받을 수 있습니다. 받은 파일은 기기 안에만 저장됩니다.
+
+## 멀티플레이
+게임 메뉴 › 월드 설정 › 멀티플레이를 "온라인"으로 바꾸면 지금 월드가 열리고 초대 코드가 나옵니다. 친구는 타이틀 › 멀티플레이 › 직접 연결(또는 서버 추가)에 초대 코드를 입력합니다. 인터넷 연결이 필요하며, EMQX 공개 중계 서버를 거칩니다.
+
+## 업데이트 정보
+`latest.json`에 최신 버전, APK 주소, 크기, SHA-256이 있습니다. 앱의 업데이트 확인이 이 파일을 읽습니다.
+
+이 저장소에는 설치 파일만 있고 소스 코드는 공개하지 않습니다. Minecraft Mini는 비공식 팬 프로젝트이며 Mojang Studios 및 Microsoft와 관련이 없습니다.
