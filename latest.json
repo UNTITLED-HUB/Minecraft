@@ -1,8 +1,8 @@
 {
- "version": "1.7",
- "versionCode": 9,
- "apk": "https://untitled-hub.github.io/Minecraft/MinecraftMini-1.7.apk",
- "size": 87957023,
- "sha256": "53810964ee2b4d2555a094afb288bb9987cdb8b2c422524b770a4efc13d676ae",
- "notes": "1.7: 물이 얼룩져 보이던 문제를 고쳤습니다. 자동 해상도 조절이 켜져 있어도 화면이 깜빡이지 않습니다. 렌더 거리를 최대로 해도 프레임이 더 잘 나오도록 성능을 개선했습니다. 일시정지 메뉴의 '친구 초대'로 6자리 코드나 링크를 보내면 친구가 바로 들어올 수 있습니다."
+ "version": "1.8",
+ "versionCode": 10,
+ "apk": "https://untitled-hub.github.io/Minecraft/MinecraftMini-1.8.apk",
+ "size": 88006175,
+ "sha256": "aaf87faf071376097f2cbce357935b5ce703b36304dc74c4e1ae873769207f4e",
+ "notes": "1.8: 엔더 드래곤 전투를 원작 26.3 코드대로 다시 만들었습니다(수정 회복, 공격 패턴, 애니메이션, 사망 연출, 드래곤 알). 엔드에 구름이 사라지고 후렴초와 엔드 시티가 생깁니다. 얼음이 원작처럼 보입니다. 원작 소리를 받는 동안 앱을 내려도 계속 받습니다."
 }
