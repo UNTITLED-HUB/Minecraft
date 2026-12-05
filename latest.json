@@ -1,8 +1,8 @@
 {
- "version": "1.8",
- "versionCode": 10,
- "apk": "https://untitled-hub.github.io/Minecraft/MinecraftMini-1.8.apk",
- "size": 88006175,
- "sha256": "aaf87faf071376097f2cbce357935b5ce703b36304dc74c4e1ae873769207f4e",
- "notes": "1.8: 엔더 드래곤 전투를 원작 26.3 코드대로 다시 만들었습니다(수정 회복, 공격 패턴, 애니메이션, 사망 연출, 드래곤 알). 엔드에 구름이 사라지고 후렴초와 엔드 시티가 생깁니다. 얼음이 원작처럼 보입니다. 원작 소리를 받는 동안 앱을 내려도 계속 받습니다."
+ "version": "1.9",
+ "versionCode": 11,
+ "apk": "https://untitled-hub.github.io/Minecraft/MinecraftMini-1.9.apk",
+ "size": 88014367,
+ "sha256": "30ffe7208e0f7ec701b1c9b952350ffaf0ddb7050feecd2ac0b70252eb3dc01a",
+ "notes": "1.9: 멀티플레이를 새로 만들었습니다. 가능하면 방장과 직접 연결(WebRTC)해 위치를 초당 20번 주고받고, 상대가 실제 플레이어 모델·갑옷·들고 있는 아이템·이름표로 보입니다. 서로 때리고 활로 맞힐 수 있고, 채팅·사망 메시지·@a 같은 명령어가 모두에게 적용됩니다. Tab(또는 일시정지 화면)에서 플레이어 목록과 핑을 볼 수 있습니다. 다른 차원에서 죽으면 오버월드 스폰 지점에서 부활합니다. 엔드 출구 포탈이 원작 모양대로 생성됩니다."
 }

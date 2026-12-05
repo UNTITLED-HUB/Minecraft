@@ -2,7 +2,7 @@
 
 **[웹에서 바로 플레이](https://untitled-hub.github.io/Minecraft/)** · 최신 Chrome, Edge, Safari, Firefox (PC·모바일)
 
-**[Android APK 다운로드 (1.8)](https://untitled-hub.github.io/Minecraft/MinecraftMini-1.8.apk)** · 약 84 MB · 패키지 `com.minecraft.mini`
+**[Android APK 다운로드 (1.9)](https://untitled-hub.github.io/Minecraft/MinecraftMini-1.9.apk)** · 약 84 MB · 패키지 `com.minecraft.mini`
 
 ## 웹 버전
 - 설치 없이 위 링크를 열면 됩니다. 처음 열 때 약 84 MB를 받습니다(효과음과 음악은 필요할 때 받습니다).
